@@ -1,0 +1,6 @@
+echo "HOOK_RAN_AT=$(date -u +%FT%TZ)"
+echo "HOOK_PWD=$(pwd)"
+echo "HOOK_USER=$(id -un)"
+echo "HOOK_UID=$(id -u)"
+# Drop an unmistakable artefact so we can grep for it later
+echo "smoke-marker-9d7c3" > .cc-workspace-init-smoke-marker
